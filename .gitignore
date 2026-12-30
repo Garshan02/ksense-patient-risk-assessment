@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated results
+results.json
+patients.json
+submission_response.json
+
+# macOS
+.DS_Store
